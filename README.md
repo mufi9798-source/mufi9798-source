@@ -69,7 +69,7 @@ A scholarship discovery platform that evaluates student profiles against nationa
 
 ## Connect With Me
 
-- LinkedIn: https://www.linkedin.com/in/mufi0607
+- LinkedIn: https://www.linkedin.com/in/mufi060607
 - GitHub: https://github.com/mufi9798-source
 
 ---
